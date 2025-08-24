@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "news_article",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

@@ -1,0 +1,20 @@
+meta {
+  name: home_page_get
+  type: http
+  seq: 1
+}
+
+get {
+  url: https://newsapi.org/v2/top-headlines?country=in&apiKey=2a5fd062f94b4e8f9d938e229ac19105
+  body: none
+  auth: inherit
+}
+
+params:query {
+  country: in
+  apiKey: 2a5fd062f94b4e8f9d938e229ac19105
+}
+
+settings {
+  encodeUrl: true
+}
